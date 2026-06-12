@@ -106,8 +106,8 @@ export function About() {
               Passionnée par la créativité, le développement personnel et la
               découverte du monde, je cherche constamment à devenir la meilleure
               version de moi-même tout en restant fidèle à mes racines.
-              Étudiante en Licence 3 Finance et Comptabilité, j'allie rigueur
-              analytique et sensibilité créative.
+              Étudiante en DUT2 GESTION, j'allie rigueur analytique et
+              sensibilité créative.
             </p>
           </div>
         </div>

@@ -34,6 +34,10 @@ export function Image({
         "https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=100&w=2000&auto=format&fit=crop",
       "/passions/voyage.jpeg":
         "https://images.unsplash.com/photo-1436491865332-7a61a309af1c?q=100&w=2000&auto=format&fit=crop",
+      "/passions/lecture-ecriture.jpeg":
+        "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=100&w=2000&auto=format&fit=crop",
+      "/passions/anime.jpeg":
+        "https://images.unsplash.com/photo-1578632612301-419b4cf0a850?q=100&w=2000&auto=format&fit=crop",
       "/roots/casamance.jpeg":
         "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?q=100&w=2000&auto=format&fit=crop",
       "/roots/guinee-bissau.jpeg":

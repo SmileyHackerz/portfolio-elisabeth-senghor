@@ -11,7 +11,7 @@ export const portfolio: PortfolioData = {
     firstName: "Djiindji Elisabeth",
     lastName: "Ndew Senghor",
     fullName: "Djiindji Elisabeth Ndew Senghor",
-    role: "Étudiante en Finance & Comptabilité | Créative",
+    role: "Étudiante en DUT2 GESTION | Créative",
     email: "elisabethsenghor3@gmail.com",
     phone: "+221 77 994 63 86",
     whatsapp: "+221 77 994 63 86",
@@ -82,6 +82,7 @@ export const portfolio: PortfolioData = {
     {
       id: "anime",
       title: "Anime & Culture\nJaponaise",
+      image: IMAGES.passions.anime,
       size: "medium",
     },
     {
@@ -93,6 +94,7 @@ export const portfolio: PortfolioData = {
     {
       id: "lecture",
       title: "Lecture\n& Écriture",
+      image: IMAGES.passions.lecture,
       size: "small",
     },
     {
